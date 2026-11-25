@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Allen Dang&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 5320, Total Commits  (last year) : 430, Total PRs: 81, Total Issues: 268, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 5321, Total Commits  (last year) : 430, Total PRs: 81, Total Issues: 268, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 49.76543210735316;
+        stroke-dashoffset: 49.7652868764055;
       }
     }
   
